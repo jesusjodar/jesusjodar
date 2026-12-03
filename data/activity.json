@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T23:59:09+00:00",
+  "updated_at": "2026-12-03T05:14:08+00:00",
   "calendar": {
-    "totalContributions": 220,
+    "totalContributions": 224,
     "weeks": [
       {
         "contributionDays": [
@@ -2414,6 +2414,18 @@
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "weekday": 2
+          },
+          {
+            "date": "2026-12-02",
+            "contributionCount": 4,
+            "contributionLevel": "FIRST_QUARTILE",
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-03",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "weekday": 4
           }
         ]
       }
@@ -2421,25 +2433,25 @@
   },
   "commits": [
     {
-      "repo": "jesusjodar/jesusjodar.github.io",
-      "sha": "9d78fcd7c20a20020f399876aff12c247446571e",
-      "message": "docs: publica la política de privacidad de Big Brothers Fit",
-      "date": "2026-11-30T19:49:09Z",
-      "url": "https://github.com/jesusjodar/jesusjodar.github.io/commit/9d78fcd7c20a20020f399876aff12c247446571e"
+      "repo": "jesusjodar/Shin-Chan-TV",
+      "sha": "a2ed49052aa28c61c93a112f7faf97f0892d0838",
+      "message": "Indica a webOS el motivo del apagado por temporizador",
+      "date": "2026-12-02T16:40:23Z",
+      "url": "https://github.com/jesusjodar/Shin-Chan-TV/commit/a2ed49052aa28c61c93a112f7faf97f0892d0838"
     },
     {
-      "repo": "jesusjodar/jesusjodar.github.io",
-      "sha": "53a93ef24e030c2492b5fb92fabd62fc49ee2abe",
-      "message": "fix: fit section titles to the full available width",
-      "date": "2026-11-17T14:33:21Z",
-      "url": "https://github.com/jesusjodar/jesusjodar.github.io/commit/53a93ef24e030c2492b5fb92fabd62fc49ee2abe"
+      "repo": "jesusjodar/Shin-Chan-TV",
+      "sha": "58f16cd9b731db6ed06efa8785d0869d44f1e3d0",
+      "message": "Limita el apagado a Shin-Chan en primer plano y oscurece solo el vídeo",
+      "date": "2026-12-02T16:39:43Z",
+      "url": "https://github.com/jesusjodar/Shin-Chan-TV/commit/58f16cd9b731db6ed06efa8785d0869d44f1e3d0"
     },
     {
       "repo": "jesusjodar/recipes",
-      "sha": "134e41c2438e030cc52c06c56dc86ca20265cdf4",
-      "message": "Validate all model context budgets, retain complete traces and fix en…",
-      "date": "2026-10-24T09:59:05Z",
-      "url": "https://github.com/jesusjodar/recipes/commit/134e41c2438e030cc52c06c56dc86ca20265cdf4"
+      "sha": "a85884a5474bcb6d950e1dd1b83e5b99c8a76b09",
+      "message": "Lead model tables with measured Inkling generation rates",
+      "date": "2026-12-02T15:30:10Z",
+      "url": "https://github.com/jesusjodar/recipes/commit/a85884a5474bcb6d950e1dd1b83e5b99c8a76b09"
     }
   ]
 }
