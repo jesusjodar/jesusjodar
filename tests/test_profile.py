@@ -72,7 +72,7 @@ class ProfileTests(unittest.TestCase):
         readme = (ROOT/"README.md").read_text()
         for path in re.findall(r'(?:src|srcset)="([^"]+)"', readme):
             self.assertTrue((ROOT/path).is_file(), path)
-        self.assertIn("Development, research and next-generation interface design", readme)
+        self.assertIn("Jesús Jódar · Software developer", readme)
         self.assertNotIn("Ideas que se convierten en sistemas", readme)
 
     def test_social_rasters_have_opaque_black_edges(self):

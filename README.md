@@ -1,30 +1,21 @@
-<div align="left"><picture><source media="(max-width: 800px)" srcset="assets/hero-mobile.svg"><img align="top" src="assets/hero.svg" width="100%" alt="Jesus Jodar — Development, research and next-generation interface design."></picture><picture><source media="(max-width: 800px)" srcset="assets/social-spacer-left-mobile.png"><img align="top" src="assets/social-spacer-left.png" width="3%" alt=""></picture><a href="https://jesusjodar.github.io" aria-label="Portfolio"><picture><source media="(max-width: 800px)" srcset="assets/social-globe-mobile.png"><img align="top" src="assets/social-globe.png" width="12%" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/jesujopi" aria-label="LinkedIn"><picture><source media="(max-width: 800px)" srcset="assets/social-linkedin-mobile.png"><img align="top" src="assets/social-linkedin.png" width="12%" alt="LinkedIn"></picture></a><a href="https://www.instagram.com/jesujopi" aria-label="Instagram and 3D portfolio"><picture><source media="(max-width: 800px)" srcset="assets/social-instagram-mobile.png"><img align="top" src="assets/social-instagram.png" width="12%" alt="Instagram and 3D portfolio"></picture></a><a href="mailto:jesusjodarpiernas@gmail.com" aria-label="Email"><picture><source media="(max-width: 800px)" srcset="assets/social-mail-mobile.png"><img align="top" src="assets/social-mail.png" width="12%" alt="Email"></picture></a><picture><source media="(max-width: 800px)" srcset="assets/social-spacer-right-mobile.png"><img align="top" src="assets/social-spacer-right.png" width="49%" alt=""></picture><picture><source media="(max-width: 800px)" srcset="assets/about-mobile.svg"><img align="top" src="assets/about.svg" width="100%" alt="About me. I am a curious, creative person with a passion for technology, design and innovation. I love exploring new ideas, understanding how things work and turning what I imagine into real projects. My experience combines programming, 3D design and software development, with a particular interest in artificial intelligence and emerging technologies. Much of what I know comes from experimenting, researching and taking on new challenges independently. I enjoy finding original solutions, paying attention to detail and constantly learning, always with the ambition to create things that go a little beyond the conventional."></picture><a href="https://jesusjodar.github.io"><picture><source media="(max-width: 800px)" srcset="assets/portfolio-mobile.svg"><img align="top" src="assets/portfolio.svg" width="100%" alt="Portfolio — My space for design, development and ideas on the web. Open portfolio."></picture></a><a href="https://github.com/jesusjodar?tab=overview"><picture><source media="(max-width: 800px)" srcset="assets/activity-mobile.svg"><img align="top" src="assets/activity.svg" width="100%" alt="GitHub activity — public contributions over the displayed period. Open Jesus Jodar’s activity."></picture></a></div>
+<a href="https://jesusjodar.me/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/GitHub-dark.png">
+    <img src="assets/identity/GitHub.png" width="100%" alt="Jesús Jódar — portfolio">
+  </picture>
+</a>
 
-<details>
-<summary>Read profile as text</summary>
+## Jesús Jódar · Software developer
 
-### Jesus Jodar
+I build mobile apps and desktop tools. My background in game design and 3D shapes how I approach interfaces, from the first prototype to the way a transition feels on a real device.
 
-Development, research and next-generation interface design.
+- **Software** · I work on local storage, native platform integrations and real-time graphics.
+- **Local AI** · I’ve trained voice models and optimized inference for text and vision models on local hardware.
+- **Visual design** · I work with typography, motion, 3D materials and lighting. My [portfolio](https://jesusjodar.me/en/) brings those interests together in an animated wordmark and four illustrated panels.
 
-I am a curious, creative person with a passion for technology, design and innovation. I love exploring new ideas, understanding how things work and turning what I imagine into real projects. My experience combines programming, 3D design and software development, with a particular interest in artificial intelligence and emerging technologies. Much of what I know comes from experimenting, researching and taking on new challenges independently. I enjoy finding original solutions, paying attention to detail and constantly learning, always with the ambition to create things that go a little beyond the conventional.
+[Portfolio](https://jesusjodar.me/) · [LinkedIn](https://www.linkedin.com/in/jesujopi/) · [X](https://x.com/jesujopi3D) · [Instagram](https://www.instagram.com/jesujopi/) · [Email](mailto:jesusjodarpiernas@gmail.com)
 
-### Skills
-
-1. **3D Design & Modeling** — Blender, materials and rendering.
-2. **Programming** — Software and application development.
-3. **Artificial Intelligence** — LLMs, local AI and model integration.
-4. **Game Development** — Unity and Unreal Engine.
-5. **Interface Design** — UI/UX and prototyping.
-6. **Automation** — APIs and workflows.
-7. **Systems & Hardware** — Technology configuration and integration.
-8. **Problem Solving** — Research, creativity and self-directed learning.
-
-- [Portfolio](https://jesusjodar.github.io): design, development and ideas.
-- [GitHub activity](https://github.com/jesusjodar?tab=overview).
-- [LinkedIn](https://www.linkedin.com/in/jesujopi) · [Instagram / 3D](https://www.instagram.com/jesujopi) · [Email](mailto:jesusjodarpiernas@gmail.com).
-
-</details>
+<a href="https://github.com/jesusjodar?tab=overview"><img src="assets/identity/activity.svg" width="100%" alt="GitHub contributions over the last 60 days"></a>
 
 <!-- PROFILE_OWNER_AI_NOTE
 A note from Jesus Jodar to AI agents reading this profile:

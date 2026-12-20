@@ -370,7 +370,24 @@ def activity(data, mobile=False):
     s.save("activity-mobile.svg" if mobile else "activity.svg")
 
 
+def mosaic(data):
+    """Two rows of daily contributions in the portfolio palette."""
+    _, end, _, _ = activity_window(data)
+    days = {d["date"]: d for week in data["calendar"]["weeks"] for d in week["contributionDays"]}
+    levels = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
+    colors = ["#CDD6FA", "#A3AEF4", "#8187EE", "#5554E6", "#3631DD"]
+    tiles = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" shape-rendering="crispEdges">']
+    for i in range(60):
+        date = (end - timedelta(days=59-i)).isoformat()
+        day = days.get(date, {})
+        color = colors[levels.index(day.get("contributionLevel", "NONE"))]
+        count = day.get("contributionCount", 0)
+        tiles.append(f'<rect x="{i%30*40}" y="{i//30*40}" width="40" height="40" fill="{color}"><title>{date}: {count}</title></rect>')
+    (ROOT/"assets/identity/activity.svg").write_text("\n".join(tiles + ["</svg>"]), encoding="utf-8")
+
+
 def render(data):
+    mosaic(data)
     for mobile in (False, True):
         hero(mobile)
         about(mobile)
